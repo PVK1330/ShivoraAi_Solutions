@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  * {
+    @apply border-gray-800;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans bg-dark-900 text-[#e2eff9] overflow-x-hidden;
+  }
+
+  /* NOISE TEXTURE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed; inset: 0; z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; opacity: 0.4;
+  }
+}
+
+@layer components {
+  .mesh-bg {
+    background: radial-gradient(ellipse 80% 60% at 20% 10%, rgba(14,165,233,0.12) 0%, transparent 60%),
+                radial-gradient(ellipse 60% 50% at 80% 80%, rgba(99,102,241,0.07) 0%, transparent 55%),
+                radial-gradient(ellipse 50% 40% at 50% 50%, rgba(14,165,233,0.08) 0%, transparent 60%),
+                #0f172a;
+  }
+
+  .glass {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(14,165,233,0.15);
+  }
+
+  .glass-light {
+    background: rgba(0,180,224,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(0,180,224,0.12);
+  }
+
+  .grad-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-brand-500 via-brand-300 to-accent-400;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-br from-brand-500 to-brand-600 border border-brand-300/30 shadow-[0_0_20px_rgba(0,180,224,0.25),inset_0_1px_0_rgba(255,255,255,0.1)] transition-all duration-300 hover:shadow-[0_0_35px_rgba(0,180,224,0.45),inset_0_1px_0_rgba(255,255,255,0.15)] hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply border border-brand-500/40 bg-transparent transition-all duration-300 hover:bg-brand-500/10 hover:border-brand-500/70 hover:-translate-y-0.5;
+  }
+
+  .tech-badge {
+    @apply inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-sm font-medium text-brand-300 transition-all hover:bg-brand-500/20;
+  }
+
+  .grid-lines {
+    background-image:
+      linear-gradient(rgba(0,180,224,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,180,224,0.05) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .section-divider {
+    background: linear-gradient(90deg, transparent, rgba(0,180,224,0.3), transparent);
+    height: 1px;
+    @apply mx-auto max-w-5xl;
+  }
+}
+
+/* CUSTOM UTILITIES */
+.typewriter-cursor::after {
+  content: '|';
+  @apply animate-pulse text-brand-500;
+}
+
+.hero-glow {
+  @apply absolute rounded-full pointer-events-none;
+  background: radial-gradient(circle, rgba(0,180,224,0.15) 0%, transparent 70%);
+}

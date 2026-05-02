@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== PRIMARY SEO ===== -->
+  <title>Shivora Technologies | Innovative IT Solutions & Digital Transformation</title>
+  <meta name="description" content="Shivora Technologies delivers world-class IT solutions — software development, AI/ML, cloud infrastructure, cybersecurity, and digital transformation for businesses worldwide." />
+  <meta name="keywords" content="Shivora Technologies, IT solutions, software development, AI ML, cloud services, cybersecurity, digital transformation, web development, mobile apps, Nashik IT company" />
+  <meta name="author" content="Shivora Technologies" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.shivoratech.com/" />
+
+  <!-- ===== OPEN GRAPH (Social) ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.shivoratech.com/" />
+  <meta property="og:title" content="Shivora Technologies | Innovative IT Solutions" />
+  <meta property="og:description" content="Empowering businesses through cutting-edge technology. Software, AI, Cloud, and Cybersecurity solutions." />
+  <meta property="og:image" content="https://www.shivoratech.com/og-image.jpg" />
+
+  <!-- ===== TWITTER CARD ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shivora Technologies | IT Solutions" />
+  <meta name="twitter:description" content="Empowering businesses through cutting-edge technology." />
+
+  <!-- ===== STRUCTURED DATA (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Shivora Technologies",
+    "url": "https://www.shivoratech.com",
+    "logo": "https://www.shivoratech.com/logo.png",
+    "description": "Innovative IT Solutions & Digital Transformation Company",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nashik",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-9876543210",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Hindi", "Marathi"]
+    },
+    "sameAs": [
+      "https://linkedin.com/company/shivoratech",
+      "https://twitter.com/shivoratech",
+      "https://github.com/shivoratech"
+    ]
+  }
+  </script>
+
+  <!-- ===== FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- ===== TAILWIND CSS ===== -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body: ['DM Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50:  '#edfcff',
+              100: '#d6f7ff',
+              200: '#adf0ff',
+              300: '#70e5ff',
+              400: '#2bd1f8',
+              500: '#00b4e0',
+              600: '#0090bf',
+              700: '#00719a',
+              800: '#005c7e',
+              900: '#004d6a',
+              950: '#002f44',
+            },
+            accent: {
+              400: '#f97316',
+              500: '#ea6c0a',
+            },
+            dark: {
+              900: '#050d15',
+              800: '#091726',
+              700: '#0e2238',
+              600: '#132d4a',
+            }
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s ease-in-out infinite',
+            'slide-up': 'slideUp 0.6s ease forwards',
+            'fade-in': 'fadeIn 0.8s ease forwards',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            slideUp: {
+              from: { opacity: '0', transform: 'translateY(30px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+            fadeIn: {
+              from: { opacity: '0' },
+              to: { opacity: '1' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: #050d15; color: #e2eff9; overflow-x: hidden; }
+
+    /* ===== NOISE TEXTURE OVERLAY ===== */
+    body::before {
+      content: '';
+      position: fixed; inset: 0; z-index: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none; opacity: 0.4;
+    }
+
+    /* ===== GRADIENT MESH BG ===== */
+    .mesh-bg {
+      background: radial-gradient(ellipse 80% 60% at 20% 10%, rgba(0,180,224,0.12) 0%, transparent 60%),
+                  radial-gradient(ellipse 60% 50% at 80% 80%, rgba(249,115,22,0.07) 0%, transparent 55%),
+                  radial-gradient(ellipse 50% 40% at 50% 50%, rgba(0,113,154,0.08) 0%, transparent 60%),
+                  #050d15;
+    }
+
+    /* ===== GLASSMORPHISM CARDS ===== */
+    .glass {
+      background: rgba(13, 34, 56, 0.6);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(0,180,224,0.15);
+    }
+    .glass-light {
+      background: rgba(0,180,224,0.05);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(0,180,224,0.12);
+    }
+
+    /* ===== NAV ===== */
+    nav { transition: all 0.3s ease; }
+    nav.scrolled {
+      background: rgba(5,13,21,0.95) !important;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 1px 0 rgba(0,180,224,0.15);
+    }
+
+    /* ===== LOGO SVG ===== */
+    .logo-mark { filter: drop-shadow(0 0 8px rgba(0,180,224,0.5)); }
+
+    /* ===== HERO GLOW ===== */
+    .hero-glow {
+      position: absolute; width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(0,180,224,0.15) 0%, transparent 70%);
+      border-radius: 50%; pointer-events: none;
+    }
+
+    /* ===== GRADIENT TEXT ===== */
+    .grad-text {
+      background: linear-gradient(135deg, #00b4e0 0%, #70e5ff 50%, #f97316 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ===== ANIMATED GRID ===== */
+    .grid-lines {
+      background-image:
+        linear-gradient(rgba(0,180,224,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,180,224,0.05) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-primary {
+      background: linear-gradient(135deg, #00b4e0, #0090bf);
+      border: 1px solid rgba(0,229,255,0.3);
+      box-shadow: 0 0 20px rgba(0,180,224,0.25), inset 0 1px 0 rgba(255,255,255,0.1);
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      box-shadow: 0 0 35px rgba(0,180,224,0.45), inset 0 1px 0 rgba(255,255,255,0.15);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      border: 1px solid rgba(0,180,224,0.4);
+      background: transparent;
+      transition: all 0.3s ease;
+    }
+    .btn-outline:hover {
+      background: rgba(0,180,224,0.1);
+      border-color: rgba(0,180,224,0.7);
+      transform: translateY(-2px);
+    }
+
+    /* ===== COUNTER ===== */
+    .counter { font-variant-numeric: tabular-nums; }
+
+    /* ===== SERVICE CARDS ===== */
+    .service-card {
+      transition: all 0.35s ease;
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(0,180,224,0.08) 0%, transparent 60%);
+      opacity: 0; transition: opacity 0.3s;
+    }
+    .service-card:hover::before { opacity: 1; }
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(0,180,224,0.35) !important;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,180,224,0.2);
+    }
+
+    /* ===== TECH BADGE ===== */
+    .tech-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 14px; border-radius: 100px;
+      background: rgba(0,180,224,0.08);
+      border: 1px solid rgba(0,180,224,0.2);
+      font-size: 13px; font-weight: 500;
+      color: #70e5ff; transition: all 0.2s;
+    }
+    .tech-badge:hover { background: rgba(0,180,224,0.15); }
+
+    /* ===== TIMELINE ===== */
+    .timeline-dot {
+      width: 14px; height: 14px; border-radius: 50%;
+      background: #00b4e0;
+      box-shadow: 0 0 12px rgba(0,180,224,0.6);
+      flex-shrink: 0;
+    }
+
+    /* ===== SCROLL REVEAL ===== */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ===== MOBILE MENU ===== */
+    #mobile-menu { transition: all 0.3s ease; max-height: 0; overflow: hidden; }
+    #mobile-menu.open { max-height: 500px; }
+
+    /* ===== STARS BG ===== */
+    .stars { position: absolute; inset: 0; overflow: hidden; }
+    .star { position: absolute; border-radius: 50%; background: white; animation: twinkle 3s infinite alternate; }
+    @keyframes twinkle { from { opacity: 0.1; } to { opacity: 0.6; } }
+
+    /* ===== TYPEWRITER ===== */
+    .typewriter-cursor::after { content: '|'; animation: blink 1s step-end infinite; color: #00b4e0; }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+
+    /* ===== FOOTER ===== */
+    footer a { transition: color 0.2s; }
+    footer a:hover { color: #00b4e0; }
+
+    /* ===== SECTION DIVIDER ===== */
+    .section-divider { background: linear-gradient(90deg, transparent, rgba(0,180,224,0.3), transparent); height: 1px; }
+
+    /* ===== INPUT FOCUS ===== */
+    .form-input:focus { outline: none; border-color: #00b4e0; box-shadow: 0 0 0 3px rgba(0,180,224,0.1); }
+  </style>
+</head>
+<body class="mesh-bg">
+
+<!-- ===================== NAVIGATION ===================== -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 py-4 px-6">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+    <!-- LOGO -->
+    <a href="#home" class="flex items-center gap-3 group">
+      <svg class="logo-mark w-10 h-10" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00b4e0"/>
+            <stop offset="100%" stop-color="#f97316"/>
+          </linearGradient>
+        </defs>
+        <!-- S hexagon mark -->
+        <polygon points="24,2 42,12 42,36 24,46 6,36 6,12" fill="none" stroke="url(#logoGrad)" stroke-width="2"/>
+        <polygon points="24,8 37,15.5 37,32.5 24,40 11,32.5 11,15.5" fill="rgba(0,180,224,0.1)" stroke="url(#logoGrad)" stroke-width="1" opacity="0.6"/>
+        <!-- S letterform -->
+        <path d="M20 19 C20 16 28 16 28 20 C28 24 20 24 20 28 C20 32 28 32 28 29" stroke="url(#logoGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <div>
+        <span class="font-display font-800 text-xl text-white">Shivora</span>
+        <span class="font-display font-400 text-xl text-brand-400"> Technologies</span>
+      </div>
+    </a>
+
+    <!-- DESKTOP NAV -->
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="#home" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Home</a>
+      <a href="#services" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Services</a>
+      <a href="#about" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">About</a>
+      <a href="#portfolio" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Portfolio</a>
+      <a href="#technologies" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Tech Stack</a>
+      <a href="#team" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Team</a>
+      <a href="#contact" class="text-sm font-medium text-gray-300 hover:text-brand-400 transition-colors">Contact</a>
+    </div>
+
+    <!-- CTA + MOBILE TOGGLE -->
+    <div class="flex items-center gap-4">
+      <a href="#contact" class="hidden lg:inline-flex btn-primary text-white text-sm font-semibold px-5 py-2.5 rounded-lg font-body">
+        Get Started →
+      </a>
+      <button id="menu-toggle" class="lg:hidden p-2 text-gray-300 hover:text-white" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobile-menu" class="lg:hidden glass mt-3 mx-0 rounded-2xl">
+    <div class="flex flex-col gap-1 p-4">
+      <a href="#home" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Home</a>
+      <a href="#services" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Services</a>
+      <a href="#about" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">About</a>
+      <a href="#portfolio" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Portfolio</a>
+      <a href="#technologies" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Tech Stack</a>
+      <a href="#team" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Team</a>
+      <a href="#contact" class="px-4 py-2.5 text-sm text-gray-300 hover:text-brand-400 hover:bg-brand-950 rounded-lg transition-all">Contact</a>
+      <a href="#contact" class="mt-2 btn-primary text-center text-white text-sm font-semibold px-5 py-2.5 rounded-lg">Get Started →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section id="home" class="relative min-h-screen flex items-center justify-center grid-lines overflow-hidden pt-20">
+
+  <!-- Stars -->
+  <div class="stars" id="stars-container"></div>
+
+  <!-- Glow orbs -->
+  <div class="hero-glow" style="top: -100px; left: -150px; opacity: 0.7;"></div>
+  <div class="hero-glow" style="bottom: -150px; right: -100px; opacity: 0.4; background: radial-gradient(circle, rgba(249,115,22,0.12) 0%, transparent 70%);"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 py-24 flex flex-col lg:flex-row items-center gap-16">
+
+    <!-- LEFT TEXT -->
+    <div class="flex-1 text-center lg:text-left">
+      <div class="inline-flex items-center gap-2 tech-badge mb-6">
+        <span class="w-2 h-2 rounded-full bg-brand-400 animate-pulse-slow"></span>
+        Innovating Since 2024 · Nashik, India
+      </div>
+
+      <h1 class="font-display font-extrabold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6 text-white">
+        Building the<br/>
+        <span class="grad-text typewriter-cursor" id="hero-typed">Digital Future</span>
+      </h1>
+
+      <p class="text-gray-400 text-lg lg:text-xl leading-relaxed max-w-xl mb-10">
+        Shivora Technologies crafts transformative software solutions — from AI-powered platforms to enterprise cloud infrastructure — that propel businesses into tomorrow.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+        <a href="#services" class="btn-primary text-white font-semibold px-8 py-3.5 rounded-xl text-base inline-flex items-center gap-2 justify-center">
+          Explore Services
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.75 9h10.5M9.75 4.5 14.25 9l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#portfolio" class="btn-outline text-white font-semibold px-8 py-3.5 rounded-xl text-base inline-flex items-center gap-2 justify-center">
+          View Portfolio
+        </a>
+      </div>
+
+      <!-- STATS ROW -->
+      <div class="flex items-center gap-8 mt-12 justify-center lg:justify-start">
+        <div>
+          <p class="font-display font-bold text-3xl text-white counter" data-target="50">0</p>
+          <p class="text-xs text-gray-500 mt-0.5">Projects Done</p>
+        </div>
+        <div class="w-px h-10 bg-gray-700"></div>
+        <div>
+          <p class="font-display font-bold text-3xl text-white counter" data-target="30">0</p>
+          <p class="text-xs text-gray-500 mt-0.5">Happy Clients</p>
+        </div>
+        <div class="w-px h-10 bg-gray-700"></div>
+        <div>
+          <p class="font-display font-bold text-3xl text-white counter" data-target="12">0</p>
+          <p class="text-xs text-gray-500 mt-0.5">Team Members</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT VISUAL -->
+    <div class="flex-1 flex justify-center lg:justify-end">
+      <div class="relative w-full max-w-md">
+        <!-- Main floating card -->
+        <div class="glass rounded-3xl p-8 animate-float relative z-10">
+          <!-- Logo large -->
+          <div class="flex justify-center mb-6">
+            <svg class="w-24 h-24" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bigLogoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#00b4e0"/>
+                  <stop offset="100%" stop-color="#f97316"/>
+                </linearGradient>
+                <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <polygon points="48,4 84,24 84,72 48,92 12,72 12,24" fill="none" stroke="url(#bigLogoGrad)" stroke-width="2.5" filter="url(#glow)"/>
+              <polygon points="48,14 74,28 74,68 48,82 22,68 22,28" fill="rgba(0,180,224,0.07)" stroke="url(#bigLogoGrad)" stroke-width="1.5" opacity="0.5"/>
+              <path d="M38 36 C38 30 58 30 58 38 C58 46 38 46 38 54 C38 62 58 62 58 56" stroke="url(#bigLogoGrad)" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+            </svg>
+          </div>
+          <h2 class="font-display font-bold text-2xl text-white text-center mb-1">Shivora Technologies</h2>
+          <p class="text-brand-400 text-sm text-center font-medium mb-6">Innovate · Build · Transform</p>
+
+          <!-- Services mini pills -->
+          <div class="flex flex-wrap gap-2 justify-center">
+            <span class="tech-badge text-xs">🤖 AI & ML</span>
+            <span class="tech-badge text-xs">☁️ Cloud</span>
+            <span class="tech-badge text-xs">🔐 Security</span>
+            <span class="tech-badge text-xs">📱 Mobile</span>
+            <span class="tech-badge text-xs">🌐 Web Dev</span>
+            <span class="tech-badge text-xs">📊 Analytics</span>
+          </div>
+        </div>
+
+        <!-- Floating badge 1 -->
+        <div class="absolute -top-4 -right-4 glass-light rounded-2xl px-4 py-2.5 z-20" style="animation: float 4s ease-in-out infinite 1s;">
+          <p class="text-xs text-gray-400">Client Satisfaction</p>
+          <p class="font-display font-bold text-xl text-brand-400">98.5%</p>
+        </div>
+
+        <!-- Floating badge 2 -->
+        <div class="absolute -bottom-4 -left-4 glass-light rounded-2xl px-4 py-2.5 z-20" style="animation: float 5s ease-in-out infinite 0.5s;">
+          <div class="flex items-center gap-2">
+            <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+            <p class="text-xs text-gray-400">Available for Projects</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-600 animate-bounce">
+    <span class="text-xs tracking-widest uppercase">Scroll</span>
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== MARQUEE CLIENTS ===================== -->
+<section class="py-10 overflow-hidden" aria-label="Trusted by clients worldwide">
+  <p class="text-center text-xs tracking-widest text-gray-600 uppercase mb-6">Trusted Technologies We Work With</p>
+  <div class="flex gap-12 animate-marquee items-center" style="animation: marquee 20s linear infinite; white-space: nowrap;">
+    <div class="flex gap-12 items-center">
+      <span class="tech-badge">React.js</span>
+      <span class="tech-badge">Node.js</span>
+      <span class="tech-badge">Python</span>
+      <span class="tech-badge">AWS</span>
+      <span class="tech-badge">Google Cloud</span>
+      <span class="tech-badge">Flutter</span>
+      <span class="tech-badge">MongoDB</span>
+      <span class="tech-badge">PostgreSQL</span>
+      <span class="tech-badge">Docker</span>
+      <span class="tech-badge">Kubernetes</span>
+      <span class="tech-badge">TensorFlow</span>
+      <span class="tech-badge">Next.js</span>
+      <span class="tech-badge">React.js</span>
+      <span class="tech-badge">Node.js</span>
+      <span class="tech-badge">Python</span>
+      <span class="tech-badge">AWS</span>
+      <span class="tech-badge">Google Cloud</span>
+      <span class="tech-badge">Flutter</span>
+    </div>
+  </div>
+  <style>@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }</style>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services" class="py-24 px-6 relative">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="tech-badge mb-4 inline-flex">Our Expertise</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-4">
+        End-to-End IT <span class="grad-text">Solutions</span>
+      </h2>
+      <p class="text-gray-400 max-w-2xl mx-auto text-lg">We deliver comprehensive technology services that help businesses scale, innovate, and stay ahead in the digital age.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Service 1 -->
+      <div class="service-card glass rounded-2xl p-7 reveal">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">🤖</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">AI & Machine Learning</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Custom AI models, NLP systems, computer vision, predictive analytics, and intelligent automation to transform your business operations.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.1s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">🌐</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">Web Development</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">High-performance web apps using React, Next.js, Node.js, and modern full-stack frameworks. From MVPs to enterprise-grade platforms.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.2s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">📱</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">Mobile App Development</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Cross-platform Flutter & React Native apps, and native iOS/Android development with sleek UI/UX and seamless performance.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.3s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">☁️</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">Cloud Infrastructure</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">AWS, GCP, and Azure architecture, migration, optimization, and managed DevOps services. Scale with confidence.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.4s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">🔐</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">Cybersecurity</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Penetration testing, security audits, VAPT, SOC monitoring, data protection, and compliance consulting to safeguard your assets.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.5s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">📊</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">Data Analytics & BI</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Business intelligence dashboards, data pipelines, real-time analytics, and insights platforms to power smarter decisions.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 7 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.6s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">⚙️</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">DevOps & Automation</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">CI/CD pipelines, Docker, Kubernetes, infrastructure-as-code, and process automation to accelerate your delivery cycles.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 8 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.7s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">🎨</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">UI/UX Design</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Research-driven design systems, wireframes, prototypes, and stunning interfaces that delight users and drive conversions.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+      <!-- Service 9 -->
+      <div class="service-card glass rounded-2xl p-7 reveal" style="transition-delay: 0.8s;">
+        <div class="w-12 h-12 rounded-xl bg-brand-950 border border-brand-700 flex items-center justify-center mb-5 text-2xl">🏢</div>
+        <h3 class="font-display font-bold text-xl text-white mb-3">IT Consulting</h3>
+        <p class="text-gray-400 text-sm leading-relaxed mb-4">Strategic technology advisory, digital transformation roadmaps, ERP implementation, and vendor management for enterprises.</p>
+        <a href="#contact" class="text-brand-400 text-sm font-medium hover:text-brand-300 inline-flex items-center gap-1">Learn More →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+    <!-- LEFT: Visual -->
+    <div class="reveal order-2 lg:order-1">
+      <div class="relative">
+        <div class="glass rounded-3xl p-8">
+          <!-- Company DNA -->
+          <h3 class="font-display font-bold text-2xl text-white mb-6">Our DNA</h3>
+          <div class="space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="timeline-dot"></div>
+              <div class="flex-1 h-px" style="background: linear-gradient(90deg, #00b4e0, transparent);"></div>
+            </div>
+            <div class="flex gap-4">
+              <div class="w-0.5 bg-brand-800 ml-[6px]"></div>
+              <div class="glass-light rounded-xl p-4 flex-1">
+                <p class="text-brand-400 text-xs font-semibold uppercase tracking-wider mb-1">2024 — Founded</p>
+                <p class="text-sm text-gray-300">Started in Nashik with a mission to democratize world-class technology for Indian businesses.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="w-0.5 bg-brand-800 ml-[6px]"></div>
+              <div class="glass-light rounded-xl p-4 flex-1">
+                <p class="text-brand-400 text-xs font-semibold uppercase tracking-wider mb-1">2024 — First Clients</p>
+                <p class="text-sm text-gray-300">Delivered 10+ successful projects for startups and SMEs across Maharashtra.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="w-0.5 bg-brand-800 ml-[6px]"></div>
+              <div class="glass-light rounded-xl p-4 flex-1">
+                <p class="text-brand-400 text-xs font-semibold uppercase tracking-wider mb-1">2025 — Expansion</p>
+                <p class="text-sm text-gray-300">Expanded to AI/ML services and cloud consulting. Team grew to 12 specialists.</p>
+              </div>
+            </div>
+            <div class="flex gap-4">
+              <div class="timeline-dot ml-[0px]" style="margin-left: 0;"></div>
+              <div class="glass-light rounded-xl p-4 flex-1 border-brand-700">
+                <p class="text-accent-400 text-xs font-semibold uppercase tracking-wider mb-1">2026 — Present</p>
+                <p class="text-sm text-gray-300">50+ projects, 30+ global clients. Building India's next tech success stories.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Values strip -->
+        <div class="grid grid-cols-3 gap-3 mt-4">
+          <div class="glass-light rounded-xl p-4 text-center">
+            <p class="text-2xl mb-1">🎯</p>
+            <p class="text-xs text-gray-400 font-medium">Precision</p>
+          </div>
+          <div class="glass-light rounded-xl p-4 text-center">
+            <p class="text-2xl mb-1">🚀</p>
+            <p class="text-xs text-gray-400 font-medium">Innovation</p>
+          </div>
+          <div class="glass-light rounded-xl p-4 text-center">
+            <p class="text-2xl mb-1">🤝</p>
+            <p class="text-xs text-gray-400 font-medium">Partnership</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Text -->
+    <div class="reveal order-1 lg:order-2">
+      <span class="tech-badge mb-4 inline-flex">About Us</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-6">
+        We Don't Just Build Software.<br/>
+        <span class="grad-text">We Build Futures.</span>
+      </h2>
+      <p class="text-gray-400 leading-relaxed mb-4">
+        Shivora Technologies is a next-generation IT company headquartered in Nashik, Maharashtra. We combine deep technical expertise with strategic thinking to deliver solutions that don't just work — they drive measurable business growth.
+      </p>
+      <p class="text-gray-400 leading-relaxed mb-8">
+        Our multidisciplinary team of engineers, designers, and strategists has a singular focus: helping you harness technology as a competitive advantage. From early-stage startups to established enterprises, we tailor every engagement to your unique goals.
+      </p>
+
+      <!-- Why Us bullets -->
+      <div class="space-y-3 mb-8">
+        <div class="flex items-start gap-3">
+          <div class="w-5 h-5 rounded-full bg-brand-950 border border-brand-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#00b4e0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="text-gray-300 text-sm">Agile development with bi-weekly sprint demos and full transparency</p>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-5 h-5 rounded-full bg-brand-950 border border-brand-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#00b4e0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="text-gray-300 text-sm">ISO-aligned quality processes with rigorous testing and code reviews</p>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-5 h-5 rounded-full bg-brand-950 border border-brand-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#00b4e0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="text-gray-300 text-sm">24/7 post-launch support with dedicated account managers</p>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="w-5 h-5 rounded-full bg-brand-950 border border-brand-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#00b4e0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="text-gray-300 text-sm">Competitive pricing with flexible engagement models</p>
+        </div>
+      </div>
+
+      <a href="#contact" class="btn-primary text-white font-semibold px-8 py-3.5 rounded-xl text-base inline-flex items-center gap-2">
+        Start a Project
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.75 9h10.5M9.75 4.5 14.25 9l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<section id="portfolio" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="tech-badge mb-4 inline-flex">Our Work</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-4">
+        Projects That <span class="grad-text">Define Excellence</span>
+      </h2>
+      <p class="text-gray-400 max-w-xl mx-auto">Real solutions delivered to real businesses — see how we've made an impact.</p>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="flex flex-wrap gap-3 justify-center mb-10">
+      <button class="filter-btn tech-badge cursor-pointer active" data-filter="all" style="background: rgba(0,180,224,0.2); border-color: rgba(0,180,224,0.5);">All Projects</button>
+      <button class="filter-btn tech-badge cursor-pointer" data-filter="web">Web Dev</button>
+      <button class="filter-btn tech-badge cursor-pointer" data-filter="mobile">Mobile</button>
+      <button class="filter-btn tech-badge cursor-pointer" data-filter="ai">AI/ML</button>
+      <button class="filter-btn tech-badge cursor-pointer" data-filter="cloud">Cloud</button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="web">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #002f44, #00719a);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">🛒</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">ShopFlow</p>
+          </div>
+          <div class="absolute inset-0 bg-brand-900 opacity-0 group-hover:opacity-40 transition-opacity flex items-center justify-center">
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">ShopFlow E-Commerce</h3>
+            <span class="tech-badge text-xs">Web Dev</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">Full-stack e-commerce platform with AI recommendations, real-time inventory, and multi-vendor support. 300% revenue growth.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">React</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Node.js</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">MongoDB</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="mobile" style="transition-delay: 0.1s;">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #1a0030, #7c3aed);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">🏥</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">MediCare+</p>
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">MediCare+ Health App</h3>
+            <span class="tech-badge text-xs">Mobile</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">Telemedicine platform with AI diagnostics, appointment scheduling, and EHR integration for 50,000+ patients.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Flutter</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Python</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Firebase</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="ai" style="transition-delay: 0.2s;">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">📈</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">FinSight AI</p>
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">FinSight AI Platform</h3>
+            <span class="tech-badge text-xs">AI/ML</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">ML-powered financial analytics dashboard with predictive modeling, risk assessment, and real-time market intelligence.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Python</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">TensorFlow</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">AWS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="cloud" style="transition-delay: 0.3s;">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #1a2a1a, #2d5a2d);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">🏭</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">IndustriaCloud</p>
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">IndustriaCloud ERP</h3>
+            <span class="tech-badge text-xs">Cloud</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">Cloud-native ERP migration for a 500-employee manufacturing firm — 60% cost reduction and 99.99% uptime.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">AWS</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Docker</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Terraform</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="web" style="transition-delay: 0.4s;">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #2a1a00, #b45309);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">🎓</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">EduNexus</p>
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">EduNexus LMS</h3>
+            <span class="tech-badge text-xs">Web Dev</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">Learning management system with live classes, AI-based assessments, and gamification for 10,000+ students.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">Next.js</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">WebRTC</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal glass rounded-2xl overflow-hidden group" data-cat="mobile" style="transition-delay: 0.5s;">
+        <div class="h-44 relative overflow-hidden" style="background: linear-gradient(135deg, #1a0a2e, #4a1a7a);">
+          <div class="absolute inset-0 flex items-center justify-center text-6xl opacity-30">🚚</div>
+          <div class="absolute inset-0 flex items-center justify-center">
+            <p class="font-display font-bold text-2xl text-white">LogiTrack</p>
+          </div>
+        </div>
+        <div class="p-5">
+          <div class="flex items-center justify-between mb-2">
+            <h3 class="font-display font-bold text-lg text-white">LogiTrack Fleet App</h3>
+            <span class="tech-badge text-xs">Mobile</span>
+          </div>
+          <p class="text-gray-400 text-sm mb-3">Real-time GPS fleet management with IoT integration, driver analytics, and predictive maintenance for logistics companies.</p>
+          <div class="flex gap-2 flex-wrap">
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">React Native</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">IoT</span>
+            <span class="text-xs px-2 py-1 rounded-md bg-dark-700 text-gray-400">GCP</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== TECHNOLOGY STACK ===================== -->
+<section id="technologies" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="tech-badge mb-4 inline-flex">Our Tech Stack</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-4">
+        Tools of <span class="grad-text">Mastery</span>
+      </h2>
+      <p class="text-gray-400 max-w-xl mx-auto">We work with the best modern technologies to deliver fast, scalable, and maintainable solutions.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="glass rounded-2xl p-6 reveal">
+        <h3 class="font-display font-bold text-lg text-brand-400 mb-4">Frontend</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">React.js</span>
+          <span class="tech-badge">Next.js</span>
+          <span class="tech-badge">Vue.js</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">Tailwind CSS</span>
+          <span class="tech-badge">Three.js</span>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-6 reveal" style="transition-delay: 0.1s;">
+        <h3 class="font-display font-bold text-lg text-brand-400 mb-4">Backend</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">Django</span>
+          <span class="tech-badge">FastAPI</span>
+          <span class="tech-badge">GraphQL</span>
+          <span class="tech-badge">Go</span>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-6 reveal" style="transition-delay: 0.2s;">
+        <h3 class="font-display font-bold text-lg text-brand-400 mb-4">Cloud & DevOps</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">AWS</span>
+          <span class="tech-badge">GCP</span>
+          <span class="tech-badge">Azure</span>
+          <span class="tech-badge">Docker</span>
+          <span class="tech-badge">Kubernetes</span>
+          <span class="tech-badge">Terraform</span>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-6 reveal" style="transition-delay: 0.3s;">
+        <h3 class="font-display font-bold text-lg text-brand-400 mb-4">AI & Data</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="tech-badge">TensorFlow</span>
+          <span class="tech-badge">PyTorch</span>
+          <span class="tech-badge">OpenAI</span>
+          <span class="tech-badge">LangChain</span>
+          <span class="tech-badge">Spark</span>
+          <span class="tech-badge">Kafka</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== TEAM ===================== -->
+<section id="team" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="tech-badge mb-4 inline-flex">Our People</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-4">
+        The Minds Behind <span class="grad-text">Shivora</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="glass rounded-2xl p-6 text-center reveal group hover:-translate-y-2 transition-transform">
+        <div class="w-20 h-20 rounded-2xl mx-auto mb-4 flex items-center justify-center text-3xl font-display font-bold text-white"
+          style="background: linear-gradient(135deg, #00719a, #f97316);">A</div>
+        <h3 class="font-display font-bold text-lg text-white">Arjun Sharma</h3>
+        <p class="text-brand-400 text-xs font-medium mb-3">Founder & CEO</p>
+        <p class="text-gray-500 text-xs leading-relaxed">10+ years in software engineering. Ex-Infosys. Visionary behind Shivora's AI-first strategy.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 text-center reveal group hover:-translate-y-2 transition-transform" style="transition-delay: 0.1s;">
+        <div class="w-20 h-20 rounded-2xl mx-auto mb-4 flex items-center justify-center text-3xl font-display font-bold text-white"
+          style="background: linear-gradient(135deg, #7c3aed, #00b4e0);">P</div>
+        <h3 class="font-display font-bold text-lg text-white">Priya Patil</h3>
+        <p class="text-brand-400 text-xs font-medium mb-3">CTO</p>
+        <p class="text-gray-500 text-xs leading-relaxed">Cloud architect and ML expert. Leads our technical direction and engineering excellence.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 text-center reveal group hover:-translate-y-2 transition-transform" style="transition-delay: 0.2s;">
+        <div class="w-20 h-20 rounded-2xl mx-auto mb-4 flex items-center justify-center text-3xl font-display font-bold text-white"
+          style="background: linear-gradient(135deg, #065f46, #00b4e0);">R</div>
+        <h3 class="font-display font-bold text-lg text-white">Rahul Deshmukh</h3>
+        <p class="text-brand-400 text-xs font-medium mb-3">Lead Developer</p>
+        <p class="text-gray-500 text-xs leading-relaxed">Full-stack ninja. React, Node.js, and microservices specialist with a passion for clean code.</p>
+      </div>
+
+      <div class="glass rounded-2xl p-6 text-center reveal group hover:-translate-y-2 transition-transform" style="transition-delay: 0.3s;">
+        <div class="w-20 h-20 rounded-2xl mx-auto mb-4 flex items-center justify-center text-3xl font-display font-bold text-white"
+          style="background: linear-gradient(135deg, #b45309, #ef4444);">S</div>
+        <h3 class="font-display font-bold text-lg text-white">Sneha Joshi</h3>
+        <p class="text-brand-400 text-xs font-medium mb-3">Head of Design</p>
+        <p class="text-gray-500 text-xs leading-relaxed">UX researcher and product designer. Creates interfaces users love and businesses profit from.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section id="testimonials" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16 reveal">
+      <span class="tech-badge mb-4 inline-flex">Client Love</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4">
+        What Our <span class="grad-text">Clients Say</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="glass rounded-2xl p-7 reveal">
+        <div class="flex gap-1 mb-4">
+          <span class="text-yellow-400">★★★★★</span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5">"Shivora Technologies transformed our legacy system into a modern cloud platform in just 3 months. The team's technical depth and communication were exceptional throughout."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-700 to-brand-500 flex items-center justify-center text-white font-bold text-sm">VK</div>
+          <div>
+            <p class="text-white text-sm font-semibold">Vikram Kumar</p>
+            <p class="text-gray-500 text-xs">CTO, TechBridge India</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-7 reveal" style="transition-delay: 0.1s;">
+        <div class="flex gap-1 mb-4">
+          <span class="text-yellow-400">★★★★★</span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5">"The AI-powered analytics dashboard they built gave us insights we never had before. Our sales team now makes data-driven decisions that increased revenue by 40%."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-700 to-pink-500 flex items-center justify-center text-white font-bold text-sm">AM</div>
+          <div>
+            <p class="text-white text-sm font-semibold">Anita Mehta</p>
+            <p class="text-gray-500 text-xs">Founder, RetailHub</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass rounded-2xl p-7 reveal" style="transition-delay: 0.2s;">
+        <div class="flex gap-1 mb-4">
+          <span class="text-yellow-400">★★★★★</span>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5">"Professional, punctual, and technically outstanding. Our Flutter app launched on time and on budget. Post-launch support has been prompt and reliable."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-700 to-teal-500 flex items-center justify-center text-white font-bold text-sm">SS</div>
+          <div>
+            <p class="text-white text-sm font-semibold">Suresh Singh</p>
+            <p class="text-gray-500 text-xs">MD, MediConnect</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider mx-auto max-w-5xl"></div>
+
+<!-- ===================== CTA BANNER ===================== -->
+<section class="py-20 px-6">
+  <div class="max-w-4xl mx-auto text-center reveal">
+    <div class="glass rounded-3xl p-12 relative overflow-hidden">
+      <div style="position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,180,224,0.12) 0%, transparent 60%); pointer-events: none;"></div>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mb-4 relative">
+        Ready to Build Something<br/><span class="grad-text">Extraordinary?</span>
+      </h2>
+      <p class="text-gray-400 text-lg mb-8 max-w-xl mx-auto relative">Let's discuss your project. Free consultation, no obligations. We respond within 24 hours.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center relative">
+        <a href="#contact" class="btn-primary text-white font-semibold px-10 py-4 rounded-xl text-base inline-flex items-center gap-2 justify-center">
+          Get Free Consultation
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3.75 9h10.5M9.75 4.5 14.25 9l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="tel:+919876543210" class="btn-outline text-white font-semibold px-10 py-4 rounded-xl text-base inline-flex items-center gap-2 justify-center">
+          📞 Call Us Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="py-24 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+    <!-- LEFT INFO -->
+    <div class="reveal">
+      <span class="tech-badge mb-4 inline-flex">Contact Us</span>
+      <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-4 mb-6">
+        Let's Start a <span class="grad-text">Conversation</span>
+      </h2>
+      <p class="text-gray-400 leading-relaxed mb-10">Have a project in mind? We'd love to hear about it. Send us a message and we'll get back to you within one business day.</p>
+
+      <div class="space-y-6">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 glass rounded-xl flex items-center justify-center flex-shrink-0 text-xl">📍</div>
+          <div>
+            <p class="text-white font-semibold mb-1">Office Address</p>
+            <p class="text-gray-400 text-sm">Shivora Technologies, Gangapur Road,<br/>Nashik, Maharashtra 422013, India</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 glass rounded-xl flex items-center justify-center flex-shrink-0 text-xl">📧</div>
+          <div>
+            <p class="text-white font-semibold mb-1">Email Us</p>
+            <a href="mailto:hello@shivoratech.com" class="text-brand-400 text-sm hover:text-brand-300">hello@shivoratech.com</a><br/>
+            <a href="mailto:careers@shivoratech.com" class="text-gray-400 text-sm hover:text-brand-400">careers@shivoratech.com</a>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 glass rounded-xl flex items-center justify-center flex-shrink-0 text-xl">📞</div>
+          <div>
+            <p class="text-white font-semibold mb-1">Call Us</p>
+            <a href="tel:+919876543210" class="text-brand-400 text-sm hover:text-brand-300">+91 98765 43210</a><br/>
+            <p class="text-gray-500 text-xs mt-0.5">Mon–Sat, 9 AM – 7 PM IST</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="flex gap-3 mt-8">
+        <a href="#" class="w-10 h-10 glass rounded-lg flex items-center justify-center text-gray-400 hover:text-brand-400 transition-colors" aria-label="LinkedIn">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" class="w-10 h-10 glass rounded-lg flex items-center justify-center text-gray-400 hover:text-brand-400 transition-colors" aria-label="Twitter">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" class="w-10 h-10 glass rounded-lg flex items-center justify-center text-gray-400 hover:text-brand-400 transition-colors" aria-label="GitHub">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="#" class="w-10 h-10 glass rounded-lg flex items-center justify-center text-gray-400 hover:text-brand-400 transition-colors" aria-label="Instagram">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="reveal glass rounded-3xl p-8">
+      <h3 class="font-display font-bold text-2xl text-white mb-6">Send a Message</h3>
+      <form id="contact-form" class="space-y-5" onsubmit="handleSubmit(event)">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm text-gray-400 mb-1.5">Full Name *</label>
+            <input type="text" required placeholder="John Doe" class="form-input w-full px-4 py-3 rounded-xl bg-dark-800 border border-dark-600 text-white text-sm placeholder-gray-600 transition-all" />
+          </div>
+          <div>
+            <label class="block text-sm text-gray-400 mb-1.5">Email *</label>
+            <input type="email" required placeholder="john@company.com" class="form-input w-full px-4 py-3 rounded-xl bg-dark-800 border border-dark-600 text-white text-sm placeholder-gray-600 transition-all" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm text-gray-400 mb-1.5">Company</label>
+          <input type="text" placeholder="Your Company Name" class="form-input w-full px-4 py-3 rounded-xl bg-dark-800 border border-dark-600 text-white text-sm placeholder-gray-600 transition-all" />
+        </div>
+        <div>
+          <label class="block text-sm text-gray-400 mb-1.5">Service Needed</label>
+          <select class="form-input w-full px-4 py-3 rounded-xl bg-dark-800 border border-dark-600 text-white text-sm transition-all appearance-none cursor-pointer">
+            <option value="" style="background: #091726;">Select a Service</option>
+            <option style="background: #091726;">AI & Machine Learning</option>
+            <option style="background: #091726;">Web Development</option>
+            <option style="background: #091726;">Mobile App Development</option>
+            <option style="background: #091726;">Cloud Infrastructure</option>
+            <option style="background: #091726;">Cybersecurity</option>
+            <option style="background: #091726;">Data Analytics & BI</option>
+            <option style="background: #091726;">IT Consulting</option>
+            <option style="background: #091726;">Other</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm text-gray-400 mb-1.5">Message *</label>
+          <textarea required rows="4" placeholder="Tell us about your project..." class="form-input w-full px-4 py-3 rounded-xl bg-dark-800 border border-dark-600 text-white text-sm placeholder-gray-600 resize-none transition-all"></textarea>
+        </div>
+        <button type="submit" id="submit-btn" class="btn-primary w-full text-white font-semibold py-3.5 rounded-xl text-base">
+          Send Message →
+        </button>
+        <p id="form-success" class="text-green-400 text-sm text-center hidden">✅ Thank you! We'll get back to you within 24 hours.</p>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="border-t border-dark-700 pt-16 pb-8 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+      <!-- Brand -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3 mb-4">
+          <svg class="logo-mark w-10 h-10" viewBox="0 0 48 48" fill="none">
+            <defs><linearGradient id="footerLogo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#00b4e0"/><stop offset="100%" stop-color="#f97316"/></linearGradient></defs>
+            <polygon points="24,2 42,12 42,36 24,46 6,36 6,12" fill="none" stroke="url(#footerLogo)" stroke-width="2"/>
+            <path d="M20 19 C20 16 28 16 28 20 C28 24 20 24 20 28 C20 32 28 32 28 29" stroke="url(#footerLogo)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          </svg>
+          <div>
+            <span class="font-display font-bold text-xl text-white">Shivora</span>
+            <span class="font-display font-400 text-xl text-brand-400"> Technologies</span>
+          </div>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed max-w-xs mb-5">Building transformative digital solutions that empower businesses to innovate, scale, and lead in an ever-evolving technological landscape.</p>
+        <p class="text-gray-600 text-xs">📍 Gangapur Road, Nashik, Maharashtra, India</p>
+        <p class="text-gray-600 text-xs mt-1">✉️ hello@shivoratech.com</p>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-display font-bold text-white mb-4">Services</h4>
+        <ul class="space-y-2">
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">AI & Machine Learning</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">Web Development</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">Mobile Apps</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">Cloud & DevOps</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">Cybersecurity</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">Data Analytics</a></li>
+          <li><a href="#services" class="text-gray-500 text-sm hover:text-brand-400">IT Consulting</a></li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h4 class="font-display font-bold text-white mb-4">Company</h4>
+        <ul class="space-y-2">
+          <li><a href="#about" class="text-gray-500 text-sm hover:text-brand-400">About Us</a></li>
+          <li><a href="#portfolio" class="text-gray-500 text-sm hover:text-brand-400">Portfolio</a></li>
+          <li><a href="#team" class="text-gray-500 text-sm hover:text-brand-400">Our Team</a></li>
+          <li><a href="#testimonials" class="text-gray-500 text-sm hover:text-brand-400">Testimonials</a></li>
+          <li><a href="#contact" class="text-gray-500 text-sm hover:text-brand-400">Careers</a></li>
+          <li><a href="#contact" class="text-gray-500 text-sm hover:text-brand-400">Contact</a></li>
+          <li><a href="#" class="text-gray-500 text-sm hover:text-brand-400">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-dark-700 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-gray-600 text-xs">© 2024 Shivora Technologies. All rights reserved. Made with ❤️ in Nashik, India.</p>
+      <div class="flex gap-4">
+        <a href="#" class="text-gray-600 text-xs hover:text-brand-400">Privacy Policy</a>
+        <a href="#" class="text-gray-600 text-xs hover:text-brand-400">Terms of Service</a>
+        <a href="#" class="text-gray-600 text-xs hover:text-brand-400">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== JS ===================== -->
+<script>
+// ===== NAV SCROLL =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ===== MOBILE MENU =====
+document.getElementById('menu-toggle').addEventListener('click', () => {
+  document.getElementById('mobile-menu').classList.toggle('open');
+});
+document.querySelectorAll('#mobile-menu a').forEach(link => {
+  link.addEventListener('click', () => document.getElementById('mobile-menu').classList.remove('open'));
+});
+
+// ===== STARS =====
+const starsContainer = document.getElementById('stars-container');
+for (let i = 0; i < 80; i++) {
+  const star = document.createElement('div');
+  star.classList.add('star');
+  const size = Math.random() * 2.5 + 0.5;
+  star.style.cssText = `
+    left: ${Math.random() * 100}%;
+    top: ${Math.random() * 100}%;
+    width: ${size}px; height: ${size}px;
+    opacity: ${Math.random() * 0.4 + 0.1};
+    animation-delay: ${Math.random() * 3}s;
+    animation-duration: ${Math.random() * 3 + 2}s;
+  `;
+  starsContainer.appendChild(star);
+}
+
+// ===== TYPEWRITER =====
+const phrases = ['Digital Future', 'AI Solutions', 'Cloud Systems', 'Mobile Apps', 'Your Vision'];
+let phraseIdx = 0, charIdx = 0, deleting = false;
+const typer = document.getElementById('hero-typed');
+function type() {
+  const current = phrases[phraseIdx];
+  if (!deleting) {
+    typer.textContent = current.slice(0, ++charIdx);
+    if (charIdx === current.length) { deleting = true; setTimeout(type, 1800); return; }
+  } else {
+    typer.textContent = current.slice(0, --charIdx);
+    if (charIdx === 0) { deleting = false; phraseIdx = (phraseIdx + 1) % phrases.length; }
+  }
+  setTimeout(type, deleting ? 60 : 100);
+}
+setTimeout(type, 1000);
+
+// ===== COUNTER ANIMATION =====
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  let count = 0;
+  const step = Math.ceil(target / 40);
+  const timer = setInterval(() => {
+    count = Math.min(count + step, target);
+    el.textContent = count + '+';
+    if (count >= target) clearInterval(timer);
+  }, 40);
+}
+
+// ===== SCROLL REVEAL =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      // trigger counter if applicable
+      const counters = entry.target.querySelectorAll('.counter');
+      counters.forEach(animateCounter);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Counter observer for hero section
+const heroObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      document.querySelectorAll('.counter').forEach(animateCounter);
+      heroObserver.disconnect();
+    }
+  });
+}, { threshold: 0.3 });
+const heroSection = document.getElementById('home');
+if (heroSection) heroObserver.observe(heroSection);
+
+// ===== PORTFOLIO FILTER =====
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => {
+      b.style.background = 'rgba(0,180,224,0.08)';
+      b.style.borderColor = 'rgba(0,180,224,0.2)';
+    });
+    btn.style.background = 'rgba(0,180,224,0.2)';
+    btn.style.borderColor = 'rgba(0,180,224,0.5)';
+
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.portfolio-item').forEach(item => {
+      if (filter === 'all' || item.dataset.cat === filter) {
+        item.style.display = 'block';
+        setTimeout(() => item.style.opacity = '1', 10);
+      } else {
+        item.style.opacity = '0';
+        setTimeout(() => item.style.display = 'none', 300);
+      }
+    });
+  });
+});
+
+// ===== FORM SUBMIT =====
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submit-btn');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  setTimeout(() => {
+    document.getElementById('form-success').classList.remove('hidden');
+    btn.textContent = '✅ Sent!';
+    e.target.reset();
+  }, 1500);
+}
+
+// ===== ACTIVE NAV ON SCROLL =====
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(sec => {
+    if (window.scrollY >= sec.offsetTop - 100) current = sec.getAttribute('id');
+  });
+  navLinks.forEach(link => {
+    link.style.color = link.getAttribute('href') === '#' + current ? '#00b4e0' : '';
+  });
+});
+</script>
+
+</body>
+</html>
